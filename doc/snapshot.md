@@ -326,4 +326,4 @@ Here, we plotted each centroid model (A - blue, B - orange, and C - purple) from
 
 \image html static_snapshots_noCC.png width=600px
 
-Finally, now that snapshot models have been assessed, we can perform [Modeling of a trajectory.] (@ref trajectories)
+Finally, now that snapshot models have been assessed, we can perform [Modeling of a trajectory.](@ref trajectories)
